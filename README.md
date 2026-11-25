@@ -187,26 +187,25 @@ Focus: AI/ML | Full Stack Development
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubha0503&layout=compact" />
 </p>
 <!-- ─── CONTRIBUTION SNAKE ─── -->
-<h2 align="center"> Contribution Snake</h2>
-<p align="center">
-  <img src="https://github.com/shubha0503/shubha0503/blob/output/github-contribution-grid-snake.svg" />
-</p>
 
-<!-- ─── ACTIVITY GRAPH ─── -->
-
-<!-- ─── ACTIVITY GRAPH ─── -->
-<h2 align="center">Activity Graph</h2>
+<!-- ─── CONTRIBUTION SNAKE ─── -->
+<h2 align="center">Contribution Snake</h2>
 
 <p align="center">
-  <a href="https://github.com/shubha0503">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=shubha0503&bg_color=0D1117&color=C084FC&line=C084FC&point=FFFFFF&hide_border=true&days=90"
-      width="95%"
-      alt="Shubha's GitHub Activity Graph"
-    />
-  </a>
+  <img
+    src="https://raw.githubusercontent.com/shubha0503/shubha0503/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
 
+
+<!-- ─── ACTIVITY GRAPH ─── -->
+<h2 align="center"> Activity Graph</h2>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubha0503&bg_color=0D1117&color=C084FC&line=C084FC&point=FFFFFF&hide_border=true" width="85%" />
+</p>
+ 
 <p align="center">
   <a href="https://github.com/shubha0503"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -220,4 +219,3 @@ Focus: AI/ML | Full Stack Development
   <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="80px" />
   <img src="https://media.giphy.com/media/PiQejEf31116URju4V/giphy.gif" width="150px" />
 </p>
-
