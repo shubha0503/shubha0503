@@ -195,7 +195,7 @@ Focus: AI/ML | Full Stack Development
 <!-- ─── ACTIVITY GRAPH ─── -->
 <h2 align="center"> Activity Graph</h2>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubha0503&bg_color=0D1117&color=C084FC&line=C084FC&point=FFFFFF&hide_border=true" width="90%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubha0503&bg_color=0D1117&color=C084FC&line=C084FC&point=FFFFFF&hide_border=true" width="85%" />
 </p>
  
 <p align="center">
